@@ -1,0 +1,3 @@
+# Documentation
+
+Complete frontend documentation.
